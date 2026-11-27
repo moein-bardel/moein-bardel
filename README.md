@@ -16,7 +16,7 @@ I enjoy turning complex data collection and processing requirements into reliabl
 - Experience in web data extraction, data validation, automation, and technical delivery
 - Additional experience in backend-team collaboration, freelance technical work, teaching, and mentoring
 
-During my professional experience, I built, configured, and troubleshot more than 750 extraction robots across 500+ websites, processed more than 1,000 CSV and JSON files, and developed automation workflows that saved approximately 4–5 hours of manual work per day in some cases.
+During my professional experience, I built, configured, and troubleshot more than 750 extraction robots across 500+ websites, processed more than 1,500 CSV and JSON files, and developed automation workflows that saved approximately 4–5 hours of manual work per day in some cases.
 
 ---
 
