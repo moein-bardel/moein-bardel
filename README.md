@@ -10,7 +10,7 @@ I enjoy turning complex data collection and processing requirements into reliabl
 
 ## About Me
 
-- B.Sc. in Computer Engineering (2024)
+- B.Sc. in Computer Engineering (2025)
 - M.Sc. in Computer Engineering, specializing in Artificial Intelligence (expected 2027)
 - Former Technical Specialist at Browse AI (January 2024 – November 2026)
 - Experience in web data extraction, data validation, automation, and technical delivery
