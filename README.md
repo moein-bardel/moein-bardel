@@ -2,9 +2,9 @@
 
 ### Web Data Extraction & Python Automation Engineer
 
-Software developer with a Computer Engineering background and professional experience in web data extraction, automation, data processing, and technical troubleshooting.
+I build practical tools and automation workflows for collecting, processing, and delivering structured data.
 
-I enjoy turning complex data collection and processing requirements into reliable, maintainable technical workflows. My current focus is strengthening my backend engineering skills through practical Python projects.
+My professional background includes web data extraction, automation, data processing, quality assurance, technical troubleshooting, and documentation. I'm currently strengthening my backend engineering skills through independent software projects.
 
 ---
 
@@ -13,79 +13,88 @@ I enjoy turning complex data collection and processing requirements into reliabl
 - B.Sc. in Computer Engineering (2025)
 - M.Sc. in Computer Engineering, specializing in Artificial Intelligence (expected 2027)
 - Former Technical Specialist at Browse AI (January 2024 – November 2026)
-- Experience in web data extraction, data validation, automation, and technical delivery
-- Additional experience in backend-team collaboration, freelance technical work, teaching, and mentoring
+- Professional experience building and troubleshooting web data extraction workflows
+- Interested in Python development, backend engineering, automation, and data infrastructure
 
 During my professional experience, I built, configured, and troubleshot more than 750 extraction robots across 500+ websites, processed more than 1,500 CSV and JSON files, and developed automation workflows that saved approximately 4–5 hours of manual work per day in some cases.
 
 ---
 
-## Technical Strengths
+## Technical Focus
 
 **Languages and scripting**
 - Python
 - JavaScript
 - Google Apps Script
 
-**Data extraction and processing**
-- Web data extraction
+**Web data extraction**
+- Web scraping and data extraction
 - XPath and regular expressions
-- Data cleaning and normalization
-- Data validation and quality checks
+- Structured data collection
 - CSV and JSON processing
 
-**Automation and technical delivery**
+**Data processing**
+- Data cleaning and normalization
+- Data validation and quality checks
+- Duplicate detection and resolution
 - Workflow automation
-- Google Sheets automation
+
+**Engineering practices**
 - Troubleshooting and debugging
 - Technical documentation
-- Customer-oriented problem solving
-
-My strongest practical experience is in Python-supported automation, web data extraction, data processing, and technical delivery. My backend engineering skills are an active area of development.
+- Reproducible workflows
+- Maintainable software development
 
 ---
 
 ## Selected Projects
 
-I use this section to showcase independent projects that demonstrate practical engineering skills, clear documentation, and reproducible results.
+### Shopping List App
+A Persian RTL shopping-list application with a mobile-oriented interface, Supabase integration, and PWA capabilities.
 
-Projects will be added as they reach a meaningful, documented state.
+Repository: https://github.com/moein-bardel/shopping-list-app
+
+### Rustica Workshop Website
+A Persian RTL workshop website with a product catalog and an administrative management panel powered by Supabase.
+
+Repository: https://github.com/moein-bardel/rustica_workshop_website
+
+### TechCrunch Article Extractor
+An early Python project exploring website extraction, HTML parsing, PostgreSQL storage, and report generation.
+
+Repository: https://github.com/moein-bardel/techcrunch-data-extractor
 
 ---
 
-## Current Focus
+## Current Focus: MESH Suite
 
-**MESH Fetch — Planned Independent Project**
+MESH is a planned modular data platform for collecting, processing, and delivering data.
 
-A Python-based API for web data extraction and monitoring.
+| Product | Purpose | Status |
+| --- | --- | --- |
+| MESH Scout | Website data extraction | Planned / in development |
+| MESH Forge | File handling and data processing | Planned |
+| MESH Relay | Integrations and data synchronization | Planned |
 
-The planned scope includes:
+The products are intended to work together as a connected data pipeline. Their capabilities will be documented as implementation progresses.
 
-- Configurable extraction rules
-- Structured data validation
-- PostgreSQL persistence
+---
+
+## What I'm Learning
+
+- Backend engineering and API design
+- Reliable data processing systems
+- Database design and persistence
 - Automated testing
-- API documentation
-- Reproducible deployment
-
-This is an independent project in development, not a completed product. Its implementation and capabilities will be documented as they are built.
+- Software architecture
+- Production-oriented Python development
 
 ---
 
-## What I Value
+## Contact
 
-- Clear and maintainable code
-- Reliable data and predictable workflows
-- Practical problem solving
-- Thorough testing and documentation
-- Continuous learning and technical improvement
+- LinkedIn: https://www.linkedin.com/in/moein-bardel/
+- Email: brl.moein@gmail.com
+- GitHub: https://github.com/moein-bardel
 
----
-
-## Let's Connect
-
-- **LinkedIn:** [Moein Bardel](https://www.linkedin.com/in/moein-bardel/)
-- **Email:** [brl.moein@gmail.com](mailto:brl.moein@gmail.com)
-- **GitHub:** [moein-bardel](https://github.com/moein-bardel)
-
-I'm interested in remote opportunities involving web data extraction, Python automation, Python development, and backend engineering.
+I'm interested in opportunities involving Python development, web data extraction, automation, and backend engineering.
