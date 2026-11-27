@@ -47,25 +47,6 @@ During my professional experience, I built, configured, and troubleshot more tha
 
 ---
 
-## Selected Projects
-
-### Shopping List App
-A Persian RTL shopping-list application with a mobile-oriented interface, Supabase integration, and PWA capabilities.
-
-Repository: https://github.com/moein-bardel/shopping-list-app
-
-### Rustica Workshop Website
-A Persian RTL workshop website with a product catalog and an administrative management panel powered by Supabase.
-
-Repository: https://github.com/moein-bardel/rustica_workshop_website
-
-### TechCrunch Article Extractor
-An early Python project exploring website extraction, HTML parsing, PostgreSQL storage, and report generation.
-
-Repository: https://github.com/moein-bardel/techcrunch-data-extractor
-
----
-
 ## Current Focus: MESH Suite
 
 MESH is a planned modular data platform for collecting, processing, and delivering data.
